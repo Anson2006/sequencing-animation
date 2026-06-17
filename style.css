@@ -1,0 +1,31 @@
+body {
+  background: #c43f53;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#page-container {
+  width: 400px;
+  height: 400px;
+  position: relative;
+}
+
+img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100px;
+}
+
+#alice2 {
+  display: block;
+  left: 150px;
+}
+
+#alice3 {
+  display: block;
+  left: 300px;
+}
